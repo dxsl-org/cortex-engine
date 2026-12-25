@@ -1,0 +1,105 @@
+Cortex Free Personal Use License
+
+Copyright (c) 2026 DXSL (https://dxsl.org). All rights reserved.
+
+"Cortex" means the Cortex Thinking Engine software distributed by DXSL in
+binary form, including the release archives published in this repository,
+the `cortex` CLI and background daemon (`cortex daemon`), their updates,
+and any accompanying files.
+
+1. Grant of license
+
+   DXSL grants you a free, personal, non-exclusive, non-transferable,
+   revocable license to install and use Cortex on computers you own or
+   control, for your personal use, including your own day-to-day work.
+
+2. Restrictions
+
+   Cortex is closed-source software. DXSL keeps all rights not expressly
+   granted here. You may not:
+
+   a. sell, rent, lease, lend, sublicense or redistribute Cortex, or offer
+      it to others as a hosted or managed service;
+   b. copy Cortex, except to install and use it as permitted above and to
+      keep backups;
+   c. decompile, disassemble, reverse-engineer or modify Cortex, except to
+      the extent the applicable law expressly permits this despite this
+      restriction;
+   d. remove or alter any copyright, trademark or other proprietary
+      notices.
+
+   Use of Cortex across a team, company or organisation needs DXSL's prior
+   written permission; contact haily@dxsl.org.
+
+3. Third-party services and companion tools
+
+   Cortex can connect over local IPC to companion tools you run (such as
+   Haily or Tàng thư). Your use of any third-party services or external
+   rule packs is governed by their own terms, and you are responsible for
+   complying with them.
+
+4. Third-party components
+
+   Cortex includes open-source components. Each is licensed to you under
+   its own license, and nothing in this license limits the rights those
+   licenses grant you. They are listed with their license texts in
+   THIRD_PARTY_LICENSES.md, distributed with Cortex and published in this
+   repository.
+
+5. Your responsibility — not legal advice
+
+   Cortex is an automated normative reasoning engine. Its output (including
+   draft conclusions marked `D-30`, statutory citations, and decision-tier
+   rankings) is for informational and analytical assistance only and does
+   not constitute formal legal advice or create an attorney-client
+   relationship. You are responsible for reviewing cited primary sources
+   and consulting a qualified professional before acting on any output.
+
+6. No warranty
+
+   CORTEX IS PROVIDED FREE OF CHARGE AND "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT,
+   ACCURACY, OR UNINTERRUPTED OR ERROR-FREE OPERATION.
+
+7. Limitation of liability
+
+   TO THE FULLEST EXTENT PERMITTED BY LAW, DXSL SHALL NOT BE LIABLE FOR ANY
+   INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS
+   OF DATA, PROFITS OR BUSINESS, ARISING OUT OF OR IN CONNECTION WITH THE
+   USE OF OR INABILITY TO USE CORTEX. NOTHING IN THIS LICENSE LIMITS
+   LIABILITY THAT CANNOT BE LIMITED BY LAW.
+
+8. Updates and changes
+
+   DXSL may update Cortex, change or remove features, or stop distributing
+   it, and may change this license. The license text in effect for a
+   version is the one published with it; continuing to use Cortex after a
+   change means accepting the new terms.
+
+9. Termination
+
+   This license ends automatically if you breach it. On termination you
+   must stop using Cortex and remove all copies. You may end it at any
+   time by removing Cortex.
+
+Contact: haily@dxsl.org
+
+---
+
+Tóm tắt (bản tiếng Việt chỉ để tham khảo; văn bản tiếng Anh ở trên là bản có giá trị):
+
+Cortex là phần mềm mã nguồn đóng, © DXSL. Bạn được cài và dùng Cortex miễn
+phí cho mục đích cá nhân (kể cả công việc hằng ngày của chính bạn) trên máy
+bạn sở hữu hoặc quản lý. Không được bán, cho thuê, phân phối lại, cung cấp
+như dịch vụ, sao chép ngoài mục đích cài đặt và sao lưu, dịch ngược hay sửa
+đổi Cortex, hoặc gỡ bỏ thông báo bản quyền. Dùng cho nhóm, công ty, tổ chức
+cần DXSL đồng ý trước bằng văn bản (haily@dxsl.org).
+
+Cortex là công cụ suy luận quy phạm tự động, không phải tư vấn pháp lý chính
+thức và không thay thế luật sư; người dùng tự chịu trách nhiệm đối chiếu văn
+bản nguồn trước khi áp dụng. Các thành phần mã nguồn mở đi kèm giữ nguyên
+giấy phép của chúng (xem THIRD_PARTY_LICENSES.md). Phần mềm được cung cấp
+nguyên trạng, không bảo hành; DXSL không chịu trách nhiệm về thiệt hại gián
+tiếp hay mất dữ liệu trong phạm vi pháp luật cho phép. Giấy phép tự chấm dứt
+khi bạn vi phạm.
