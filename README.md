@@ -41,21 +41,24 @@ Tải gói nén cho hệ điều hành của bạn tại mục [Releases](https:
 
 | Hệ điều hành | Gói phát hành |
 |---|---|
-| Windows 10/11 (x64) | [`cortex-0.1.0-windows-x86_64.zip`](https://github.com/dxsl-org/cortex-engine/releases/latest) |
+| Windows 10/11 (x64) | [`cortex-0.1.1-windows-x86_64.zip`](https://github.com/dxsl-org/cortex-engine/releases/latest) |
 
 ```powershell
+# Cài đặt vào thư mục chuẩn %LOCALAPPDATA%\Cortex\ (để Haily & Tàng thư tự nhận diện)
+.\install-user.ps1
+
 # Kiểm tra cổng biên dịch 7 phép
-.\cortex.exe check-gate
+cortex check-gate
 
 # Suy luận & kết xuất câu mẫu tiếng Việt khóa chứng minh (thực thi D-30)
-.\cortex.exe answer --goal unlawful --facts '{"asserted_ground":"a","contract_type":"indefinite","notice_days":15}' --render
+cortex answer --goal unlawful --facts '{"asserted_ground":"a","contract_type":"indefinite","notice_days":15}' --render
 
-# Chạy tiến trình nền IPC cục bộ cho Haily và Tàng thư
-.\cortex.exe daemon
+# Chạy tiến trình nền IPC cục bộ cho Haily và Tàng thư (tự tắt sau 10 phút rảnh nếu kèm --idle-timeout-secs 600)
+cortex daemon
 ```
 
 - **Xác minh mã băm:** mỗi bản phát hành đều đính kèm tệp `SHA256SUMS.txt`. Trên Windows:
-  `Get-FileHash .\cortex-0.1.0-windows-x86_64.zip -Algorithm SHA256`
+  `Get-FileHash .\cortex-0.1.1-windows-x86_64.zip -Algorithm SHA256`
 
 ## Giấy phép
 
@@ -89,7 +92,7 @@ Cortex's source code is not public. Cortex is free for personal use under its [l
 
 ### Install
 
-Download the archive for your OS from [Releases](https://github.com/dxsl-org/cortex-engine/releases) and verify its digest against `SHA256SUMS.txt`.
+Download the archive for your OS from [Releases](https://github.com/dxsl-org/cortex-engine/releases), verify its digest against `SHA256SUMS.txt`, and run `.\install-user.ps1` (installs `cortex.exe` to `%LOCALAPPDATA%\Cortex\` for automatic discovery by Haily and Tàng thư, supporting on-demand `cortex daemon --idle-timeout-secs 600`).
 
 ### License
 
